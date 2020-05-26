@@ -15,7 +15,7 @@ Camera references:
 
 ### Mockup Camera:
 
-<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraTheWitcher3.jpg" align="centre" height="400" width="1020">
+<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/mockup.png" align="centre" height="400" width="1020">
 
 # Controls
 
