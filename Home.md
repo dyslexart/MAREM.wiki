@@ -1,4 +1,5 @@
-<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Logo_Base.png" align="left" height="140" width="120" >
+<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Logo_Base.png" align="left" height="160" width="120" >
+
 Welcome to the MahRem The Kanna Adventures wiki!
 In this game the player will overcome the challenges presented to Kanna. 
 These range from taking down an intergalactic pirate gang to solving puzzles in runic temples. 
