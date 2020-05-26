@@ -28,5 +28,11 @@ Camera references:
 * Weak attack: Left Mouse Button.
 ### Camera Controls
 * Camera movement/rotation: Mouse Axis Movement.
+### Menu Controls
+* Select: Left Mouse Button.
+* Go back: ESCAPE.
 
+## Dualshock 4 (PS4 Controller)
+
+### Gameplay Controls
 
