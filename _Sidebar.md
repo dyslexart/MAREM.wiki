@@ -8,3 +8,5 @@
 * [Camera & Controls](https://github.com/dyslexart/MahRemLosViajesDeKanna/wiki/Camera-&-Controls)
 
 * [Game Flow](https://github.com/dyslexart/MahRemLosViajesDeKanna/wiki/Game-Flow)
+
+* [Game Elements](https://github.com/dyslexart/MahRemLosViajesDeKanna/wiki/Game-Elements)
