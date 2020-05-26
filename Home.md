@@ -1,4 +1,4 @@
-<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Logo_Base.png" align="right" height="180" width="120" >
+<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Logo_Base.png" align="right" height="180" width="120">
 
 ## Welcome to the MahRem The Kanna Adventures!
 In this game the player will overcome the challenges presented to Kanna. 
