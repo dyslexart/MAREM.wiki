@@ -4,4 +4,4 @@
 
 Ratchet & Clank:
 
-![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Ratchet & Clank Camera"
+![alt text](WikiResources/Camera & Controls/camaraRatchetyClank.jpg "Ratchet & Clank Camera"
