@@ -43,7 +43,7 @@ Camera references:
 * Jump: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Cross Button).
 * Change weapon (Selection Wheel): L1.
 * Actions: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Cross Button).
-* Pause, go back, cancel: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Circle Button).
+* Pause, go back, cancel: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_circle.png" align="centre" height="15" width="20"> (Circle Button).
 * Strong attack: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Triangle Button).
 * Weak attack: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Circle Button).
 ### Camera Controls
