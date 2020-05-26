@@ -39,5 +39,5 @@ Camera references:
 * Player movement: Left Joystick.
 * Run: L3.
 * Dodge: 
-* Jump: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="10" width="10"> 
+* Jump: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> 
 * Change Weapon (Selection Wheel): L1.
