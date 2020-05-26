@@ -39,17 +39,17 @@ Camera references:
 ### Gameplay Controls
 * Player movement: Left Joystick.
 * Run: L3.
-* Dodge: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_circle.png" align="centre" height="15" width="15"> (Square Button).
+* Dodge: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_square.png" align="centre" height="15" width="15"> (Square Button).
 * Jump: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Cross Button).
 * Change weapon (Selection Wheel): L1.
 * Actions: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Cross Button).
 * Pause, go back, cancel: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_circle.png" align="centre" height="15" width="17"> (Circle Button).
 * Strong attack: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Triangle Button).
-* Weak attack: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Circle Button).
+* Weak attack: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_circle.png" align="centre" height="15" width="17"> (Circle Button).
 ### Camera Controls
 * Camera movement: Right Joystick.
 * Fix Enemy: R3.
 ### Menu Controls
 * Select: Left Joystick, Directional Buttons.
 * Accept: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Cross Button).
-* Go back: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Circle Button).
+* Go back: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_circle.png" align="centre" height="15" width="17"> (Circle Button).
