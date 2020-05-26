@@ -4,4 +4,4 @@
 
 Ratchet & Clank:
 
-![alt text](https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg "Ratchet & Clank Camera"
+<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera_&_Controls/Logo_Base.png" align="centre" height="1020" width="720">
