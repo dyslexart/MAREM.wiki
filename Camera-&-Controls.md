@@ -4,4 +4,4 @@
 
 Ratchet & Clank:
 
-<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="1020" width="720">
+<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="720" width="1020">
