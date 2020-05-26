@@ -24,11 +24,12 @@ Camera references:
 * Jump: SPACE.
 * Change weapon: 1, 2, 3, 4, Q.
 * Actions: E.
-* Exit, go back, cancel: ESCAPE.
+* Pause, go back, cancel: ESCAPE.
 * Strong attack: Right Mouse Button.
 * Weak attack: Left Mouse Button.
 ### Camera Controls
 * Camera movement/rotation: Mouse Axis Movement.
+* Fix Enemy: Mousewheel.
 ### Menu Controls
 * Select: Left Mouse Button.
 * Go back: ESCAPE.
@@ -38,6 +39,17 @@ Camera references:
 ### Gameplay Controls
 * Player movement: Left Joystick.
 * Run: L3.
-* Dodge: 
-* Jump: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> 
-* Change Weapon (Selection Wheel): L1.
+* Dodge: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Square Button).
+* Jump: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Cross Button).
+* Change weapon (Selection Wheel): L1.
+* Actions: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Cross Button).
+* Pause, go back, cancel: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Circle Button).
+* Strong attack: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Triangle Button).
+* Weak attack: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Circle Button).
+### Camera Controls
+* Camera movement: Right Joystick.
+* Fix Enemy: R3.
+### Menu Controls
+* Select: Left Joystick, Directional Buttons.
+* Accept: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Cross Button).
+* Go back: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Circle Button).
