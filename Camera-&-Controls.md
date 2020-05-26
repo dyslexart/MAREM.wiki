@@ -20,6 +20,7 @@ Camera references:
 ### Gameplay Controls
 * Player movement: W, A, S, D.
 * Run: SHIFT.
+* Dodge: ALT.
 * Jump: SPACE.
 * Change weapon: 1, 2, 3, 4, Q.
 * Actions: E.
@@ -35,4 +36,8 @@ Camera references:
 ## Dualshock 4 (PS4 Controller)
 
 ### Gameplay Controls
-
+* Player movement: Left Joystick.
+* Run: L3.
+* Dodge: 
+* Jump: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="50" width="50"> 
+* Change Weapon (Selection Wheel): L1.
