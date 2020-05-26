@@ -19,5 +19,14 @@ Camera references:
 
 ### Gameplay Controls
 * Player movement: W, A, S, D.
+* Run: SHIFT.
 * Jump: SPACE.
-* 
+* Change weapon: 1, 2, 3, 4, Q.
+* Actions: E.
+* Exit, go back, cancel: ESCAPE.
+* Strong attack: Right Mouse Button.
+* Weak attack: Left Mouse Button.
+### Camera Controls
+* Camera movement/rotation: Mouse Axis Movement.
+
+
