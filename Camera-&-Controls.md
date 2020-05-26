@@ -2,6 +2,7 @@
 
 3rd person perspective camera pointing to the player.
 
-Ratchet & Clank: 
+Ratchet & Clank:
+
 !(https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1"
 
