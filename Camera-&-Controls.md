@@ -39,7 +39,7 @@ Camera references:
 ### Gameplay Controls
 * Player movement: Left Joystick.
 * Run: L3.
-* Dodge: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Square Button).
+* Dodge: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_circle.png" align="centre" height="15" width="15"> (Square Button).
 * Jump: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Cross Button).
 * Change weapon (Selection Wheel): L1.
 * Actions: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="15" width="15"> (Cross Button).
