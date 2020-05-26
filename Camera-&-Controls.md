@@ -8,4 +8,4 @@ Ratchet & Clank:
 
 The Witcher 3:
 
-<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraTheWitcher3.jpg" align="centre" height="1920" width="1080">
+<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraTheWitcher3.jpg" align="centre" height="1080" width="1920">
