@@ -48,7 +48,7 @@ Camera references:
 * Jump: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_cross.png" align="centre" height="14" width="16"> (Cross Button).
 * Change weapon (Selection Wheel): L1.
 * Actions: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_cross.png" align="centre" height="14" width="16"> (Cross Button).
-* Pause, go back, cancel: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_circle.png" align="centre" height="14" width="16"> (Circle Button).
+* Pause, go back, cancel: Options Button.
 * Strong attack: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_triangle.png" align="centre" height="14" width="16"> (Triangle Button).
 * Weak attack: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_circle.png" align="centre" height="14" width="16"> (Circle Button).
 * Map: TouchPad Button.
