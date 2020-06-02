@@ -32,6 +32,7 @@ Camera references:
 * Strong attack: Right Mouse Button.
 * Weak attack: Left Mouse Button.
 * Map: M.
+* Finishing move: F.
 ### Camera Controls
 * Camera movement/rotation: Mouse Axis Movement.
 * Fix Enemy: Mousewheel.
@@ -49,9 +50,10 @@ Camera references:
 * Change weapon (Selection Wheel): L1.
 * Actions: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_circle.png" align="centre" height="14" width="16"> (Circle Button).
 * Pause, go back, cancel: Options Button.
-* Strong attack: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_triangle.png" align="centre" height="14" width="16"> (Triangle Button).
+* Strong attack: R2
 * Weak attack: R1.
 * Map: TouchPad Button.
+* Finishing move: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_triangle.png" align="centre" height="14" width="16"> (Triangle Button).
 ### Camera Controls
 * Camera movement: Right Joystick.
 * Fix Enemy: R3.
