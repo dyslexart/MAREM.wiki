@@ -33,6 +33,7 @@ Camera references:
 * Weak attack: Left Mouse Button.
 * Map: M.
 * Finishing move: F.
+* Defense: Control.
 ### Camera Controls
 * Camera movement/rotation: Mouse Axis Movement.
 * Fix Enemy: Mousewheel.
@@ -54,6 +55,7 @@ Camera references:
 * Weak attack: R1.
 * Map: TouchPad Button.
 * Finishing move: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_triangle.png" align="centre" height="14" width="16"> (Triangle Button).
+* Defense: L2.
 ### Camera Controls
 * Camera movement: Right Joystick.
 * Fix Enemy: R3.
