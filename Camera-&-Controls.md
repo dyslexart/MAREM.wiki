@@ -31,6 +31,7 @@ Camera references:
 * Pause, go back, cancel: ESCAPE.
 * Strong attack: Right Mouse Button.
 * Weak attack: Left Mouse Button.
+* Map: M.
 ### Camera Controls
 * Camera movement/rotation: Mouse Axis Movement.
 * Fix Enemy: Mousewheel.
@@ -50,6 +51,7 @@ Camera references:
 * Pause, go back, cancel: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_circle.png" align="centre" height="14" width="16"> (Circle Button).
 * Strong attack: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_triangle.png" align="centre" height="14" width="16"> (Triangle Button).
 * Weak attack: <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/b_circle.png" align="centre" height="14" width="16"> (Circle Button).
+* Map: TouchPad Button.
 ### Camera Controls
 * Camera movement: Right Joystick.
 * Fix Enemy: R3.
