@@ -3,6 +3,7 @@
 
 * [Introduction](https://github.com/dyslexart/MahRemLosViajesDeKanna/wiki/Introduction)
 
+* [Characters](https://github.com/dyslexart/MahRemLosViajesDeKanna/wiki/Characters)
 
 * [Mechanics & Dynamics](https://github.com/dyslexart/MahRemLosViajesDeKanna/wiki/Mechanics-&-Dynamics)
 
