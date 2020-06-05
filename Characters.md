@@ -1,11 +1,14 @@
 # Kanna Lance
-Descripción
-Habilidades
+## Historia
+## Descripción física
+## Habilidades
 
 # Pietro Lance
-Descripción
-Habilidades
+## Historia
+## Descripción física
+## Habilidades
 
 # Volturb
-Descripción
-Habilidades
+## Historia
+## Descripción física
+## Habilidades
