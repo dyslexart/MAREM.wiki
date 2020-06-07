@@ -168,3 +168,13 @@ There are runic-style decorations throughout the temple.
 ![](https://github.com/dyslexart/MAREM/blob/master/WikiResources/referencia2.png?raw=true)
 
 ![](https://github.com/dyslexart/MAREM/blob/master/WikiResources/referencia3.png?raw=true)
+
+![](https://github.com/dyslexart/MAREM/blob/master/WikiResources/referencia4.png?raw=true)
+
+![](https://github.com/dyslexart/MAREM/blob/master/WikiResources/referencia5.png?raw=true)
+
+![](https://github.com/dyslexart/MAREM/blob/master/WikiResources/referencia6.png?raw=true)
+
+![](https://github.com/dyslexart/MAREM/blob/master/WikiResources/referencia7.png?raw=true)
+
+![](https://github.com/dyslexart/MAREM/blob/master/WikiResources/referencia8.png?raw=true)
