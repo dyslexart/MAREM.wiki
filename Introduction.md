@@ -1,3 +1,5 @@
+<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Logo_Base.png" align="right" height="180" width="120">
+
 ## Overview
 
 ***
