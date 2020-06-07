@@ -1,4 +1,7 @@
 ## Beurit
+
+![Beurit Concept](https://github.com/dyslexart/MAREM/blob/master/WikiResources/Beurit.jpg?raw=true)
+
 Small animal that usually inhabits caves and forests, feeds on anything it can chew. It is usually peaceful unless it feels its territory invaded.
 ### Skills:
 Jump, bite, shoot fruit seeds.
