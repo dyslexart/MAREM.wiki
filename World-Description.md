@@ -36,7 +36,7 @@ We will start by explaining this green and its planet. Khoan is full of rivers a
 Ormän is one of the most leafy and dense forests in Khoän. Forest of evergreen trees and at the same time deciduous. We can also find grasses that cover the forest floor, all accompanied by limestone rocks and areas with small lakes. The animals in this forest are very shy and do not want to be seen by new intruders, except for an animal that is not intimidated by the presence of strangers and is known as Beurit. This small animal usually lives in caves and forests, feeds on food found in the corners and is usually peaceful unless it feels that its territory is invaded. So he can react violently by attacking from a bite and also making use of his special ability which is to shoot fruit seeds.
 ![beurit](https://github.com/dyslexart/MAREM/blob/master/WikiResources/beurit.png?raw=true)
                                    
-                                              Visual reference image of a Beurit
+
 
 The Ormän forest is bordered by rocks, small mountains or hills, trees and lakes. This scenario is divided into 2 maps which are as follows:
 
