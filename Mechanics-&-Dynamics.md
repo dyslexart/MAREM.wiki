@@ -16,4 +16,4 @@
 * Fix enemy: the player will be able to focus on one enemy during the fights.
 * Double jump: to reach higher or farther places, the player will be able to jump a second time in the air.
 * Gravity: depending on the planet the player is, there will be different gravity.
-
+* Shop: it is possible to buy and sell things that the player can find during the game.
