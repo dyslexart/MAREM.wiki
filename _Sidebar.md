@@ -5,7 +5,7 @@
 
 * [Characters](https://github.com/dyslexart/MahRemLosViajesDeKanna/wiki/Characters)
 
-* [Enemys](https://github.com/dyslexart/MahRemLosViajesDeKanna/wiki/Enemys)
+* [Enemies](https://github.com/dyslexart/MahRemLosViajesDeKanna/wiki/Enemys)
 
 * [Mechanics & Dynamics](https://github.com/dyslexart/MahRemLosViajesDeKanna/wiki/Mechanics-&-Dynamics)
 
