@@ -2,8 +2,6 @@
 
 ## Overview
 
-***
-
 ###  Type
 * Adventure Game
 * Platforms
