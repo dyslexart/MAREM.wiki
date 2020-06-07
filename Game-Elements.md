@@ -117,7 +117,8 @@ The main resource is:
 * Buildings
 * Shop
 * Sand
-
+* Pier
+* Sea ​​port
 
 ### Planet3:
 * Rune temple 3
