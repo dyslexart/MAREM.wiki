@@ -1,3 +1,5 @@
+<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Logo_Base.png" align="right" height="180" width="120">
+
 ## Early Game
 The player begins by watching a cinematic that introduces him to Kanna situation and world. In this cinematic we can see how Kanna's grandfather (Pietro) is captured by pirates who are chasing an orb that you currently have. Before being captured, Pietro sends you to a planet with the orb and a name, Volturb.
 
