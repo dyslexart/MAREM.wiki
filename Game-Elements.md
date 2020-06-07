@@ -76,7 +76,7 @@ The main resource is:
 
 
 ###  Low Priority
-* Other decoration obects
+* Other decoration objects
 
 
 
@@ -118,7 +118,7 @@ The main resource is:
 * Shop
 * Sand
 * Pier
-* Sea ​​port
+* Seaport
 
 ### Planet3:
 * Rune temple 3
