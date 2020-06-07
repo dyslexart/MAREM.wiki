@@ -1,5 +1,5 @@
 ## Kanna Lance
-
+![Kanna Lance Concept](https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/ConceptKana.2.jpg?raw=true)
 
 ### History
 Our protagonist is Kanna Lance, a 16-year-old girl who lives with her grandfather on the planet Çiftic, is a young extrovert with great passion and with a great deal of knowledge in mechanics, which is her passion. Kanna takes care of the farm where she lives with her grandfather, until one day her peace is broken when visited by some space pirates. That forces Kanna to part with her grandfather and visit distant worlds to save the world from those terrible enemies.
@@ -16,6 +16,9 @@ Strong and does not hesitate to defend itself when necessary.
 It has great jumping capacity thanks to the boots that were created, they allow you to double jump.
 
 ## Pietro Lance
+
+![Pietro Lance](https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Pietro.jpg?raw=true)
+
 ### History
 Pietro is a human who has lived many adventures throughout his life. In his youth he was a space treasure hunter who traveled multiple universes in search of adventures, mysteries and treasures, these trips gave him many joys and, at the same time, led to many losses. Everything lived so far has forged Pietro's personality, being an apparently distant person, but if you manage to break his shell of security, you see how nice and good guy he is.
 
@@ -29,6 +32,8 @@ Pietro knows that it is suffering, that's why at the first contact he can seem l
 Brute strength, infiltration and healing abilities.
 
 ## Volturb
+![Volturb Concept](https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Golem.jpg?raw=true)
+
 ### History
 A rune stone with a big heart, which is part of a very old culture that dates back older than the space itself. Volturb was one of the warriors who participated in the war against mechanical beings, he fought to complete his mission and become a lose. Volturb rests in a hidden temple, waiting to wake up when the world needs his power.
 
