@@ -1,3 +1,5 @@
+<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Mockup.png" align="right" height="800" width="675">
+
 <img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Logo_Base.png" align="right" height="180" width="120">
 
 ## Welcome to the MAREM: The Kanna Adventures!
