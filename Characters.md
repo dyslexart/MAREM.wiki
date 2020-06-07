@@ -1,4 +1,6 @@
 ## Kanna Lance
+
+
 ### History
 Our protagonist is Kanna Lance, a 16-year-old girl who lives with her grandfather on the planet Çiftic, is a young extrovert with great passion and with a great deal of knowledge in mechanics, which is her passion. Kanna takes care of the farm where she lives with her grandfather, until one day her peace is broken when visited by some space pirates. That forces Kanna to part with her grandfather and visit distant worlds to save the world from those terrible enemies.
 
