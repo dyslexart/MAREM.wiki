@@ -17,18 +17,11 @@ The player can use his gears to buy potions and revives
 ## Type of Players
 Mahrem is focused to two types of players; Achievers and Explorers.
 
-For explorers Mahrem provides a fantasy world with life-filled planets to discover. For the most achiever public, the game presents an optional challenge that is to get collectibles distributed throughout the Kanna universe
+For explorers Mahrem provides a fantasy world with life-filled planets to discover. For the most achiever public, the game presents an optional challenge that is to get collectibles distributed throughout the Kanna universe.
 
-Types of Fun
-Discovery
-Creation
-Beauty
-Power
-Gathering
-Feedback
-Positive feedback examples:
-Building a Unique Building adds a permanent bonus.
-Reject/resist an event will delete a negative effect.
-Negative feedback examples:
-Events produce a bad effect over time.
-Not rejecting/resist an event produces a bad effect.
+## Types of Fun
+* Discovery
+* Explore
+* Beauty
+* Parkour
+* Meet people
