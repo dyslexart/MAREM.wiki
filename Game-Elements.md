@@ -121,6 +121,11 @@ The main resource is:
 
 ### Planet3:
 * Rune temple 3
+* Ornaments rune temple 3
+* Entrance face door
+* Rocks
+* Ancient Gears
+* Lights rocks
 
 
 
