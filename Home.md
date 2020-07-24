@@ -1,4 +1,4 @@
-<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Mockup.png" align="center">
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/MaremLogo.png" align="center">
 
 
 
