@@ -1,7 +1,7 @@
 
 # World Description:
 
-## Introduction:
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/INTRODUCTION.png" align="center" height="100" width="500">
 
 The world of MAREM is based on a fictional universe and in the course of the video game we will visit and visualize the planets in which the story and adventures of our protagonist, Kanna Lance, take place.
 These planets are as follows:
@@ -10,20 +10,21 @@ These planets are as follows:
 2. Planet Dünya
 3. Planet Oyunun sonu
 
-
-## Architecture:
+***
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/ARCHITECTURE.png" align="center" height="100" width="500">
 
 The architecture is based on a mixture of different types, ranging from medieval to megalithic, as well as modern futuristic architecture. The types of architecture of city buildings that appear in the video game range from medieval to modern futuristic style and their variation depend on the planet on which the city is located. The temples have a fictitious architecture of mixture between Egyptian, Greek and Runic.
 
+***
 
-
-## Aesthetics:
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/AESTHETICS.png" align="center" height="100" width="500">
 
 We want to make a clear difference, marking a style away from the typical realistic graphics that show a clear and direct definition. We turn shapes into more abstract elements that teach those parts to stand out, thus forming an aesthetic that impresses and feeds an elaborate and fantastic fantasy world.
 The low poly with soft textures will help highlight the characteristics of those objects to display on the screen, making a vivid world in shapes and colours that invite you to play and enjoy the experience "Runic-Punk", a mixture of runic elements full of gears with futuristic elements.
 
+***
 
-## Environment:
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/ENVIORNMENT.png" align="center" height="100" width="500">
 
 The following describes in an orderly manner the different basic characteristics of each of the worlds we will visit. On each of the planets, we will have the opportunity to delve into some of its places and so we will also mention and comment on them.
 
@@ -150,14 +151,15 @@ There are runic-style decorations throughout the temple.
 
 ![](https://github.com/dyslexart/MAREM/blob/master/WikiResources/2ndi%20Piso.png?raw=true)
 
+***
 
-
-## Colorimetry:
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/COLORPALEETTE.png" align="center" height="100" width="500">
 
 ![](https://github.com/dyslexart/MAREM/blob/master/WikiResources/Colorimetry.png?raw=true)
 
+***
 
-## References:
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/REFERENCES.png" align="center" height="100" width="500">
 
 ![](https://github.com/dyslexart/MAREM/blob/master/WikiResources/beurit.png?raw=true)
 
