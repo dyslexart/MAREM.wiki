@@ -15,13 +15,13 @@
 * Third Person
 
 ***
-<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/AESTHTICS.png" align="center" height="100" width="300">
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/AESTHETICS.png" align="center" height="100" width="500">
 
 * Cartoon
 
 ***
 
-<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/ADJECTIVES.png" align="center" height="100" width="300">
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/ADJECTIVES.png" align="center" height="100" width="500">
 
 * Space
 * Adventure
