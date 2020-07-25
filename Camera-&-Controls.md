@@ -1,4 +1,4 @@
-# Camera
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/CAMERA.png" align="center" height="100" width="300">
 
 3rd person perspective camera pointing to the player.
 
@@ -6,18 +6,20 @@ Camera references:
 
 ### Ratchet & Clank:
 
-<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="400" width="1020">
+<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraRatchetyClank.jpg" align="centre" height="450" width="800">
 
 
 ### The Witcher 3:
 
-<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraTheWitcher3.jpg" align="centre" height="400" width="1020">
+<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Camera%20%26%20Controls/camaraTheWitcher3.jpg" align="centre" height="450" width="800">
 
 ### Mockup Camera:
 
-<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Mockup.png" align="centre" height="400" width="1020">
+<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Mockup.png" align="centre" height="450" width="800">
 
-# Controls
+***
+
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/CONTROLS.png" align="center" height="100" width="300">
 
 ## Mouse & Keyboard
 
