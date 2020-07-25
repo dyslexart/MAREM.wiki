@@ -1,4 +1,6 @@
-## Kanna Lance
+
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/KANNA%20LANCE.png" align="center" height="100" width="500">
+
 ![Kanna Lance Concept](https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/ConceptKana.2.jpg?raw=true)
 
 ### History
@@ -15,7 +17,10 @@ Mechanical expert, highly knowledgeable of machine gears and circuits.
 Strong and does not hesitate to defend itself when necessary.
 It has great jumping capacity thanks to the boots that she created, they allow you to double jump.
 
-## Pietro Lance
+***
+
+
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/PIETROLANCE.png" align="center" height="100" width="500">
 
 ![Pietro Lance](https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Pietro.jpg?raw=true)
 
@@ -31,7 +36,9 @@ Pietro knows that it is suffering, that's why at the first contact he can seem l
 ### Skills
 Brute strength, infiltration and healing abilities.
 
-## Volturb
+***
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/VOLTURB.png" align="center" height="125" width="400">
+
 ![Volturb Concept](https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Golem.jpg?raw=true)
 
 ### History
