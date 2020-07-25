@@ -1,17 +1,21 @@
 # User Interface:
 
-## Title Screen
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/TITLESCREEN.png" align="center" height="100" width="500">
 
 
-**Idea**
+*Work in progress
 
 ![](https://github.com/dyslexart/MAREM/blob/master/WikiResources/MenuPrincipal.jpg?raw=true)
 
-## **Options Screen**
+***
+
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/OPTIONSSCREEN.png" align="center" height="100" width="500">
 
 ![](https://github.com/dyslexart/MAREM/blob/master/WikiResources/MockUpOptions.jpg?raw=true)
 
-## Gameplay Screen
+***
+
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/GAMEPLAY.png" align="center" height="100" width="300">
 
 **Reference**
 
@@ -27,9 +31,12 @@ The main resource is:
 
  * Life
 
+
+***
+
 # Ideas
 
-## Objects and characters
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/objectsncharacters.png" align="center" height="100" width="500">
 
  ### Characters
 
@@ -79,8 +86,10 @@ The main resource is:
 * Other decoration objects
 
 
+***
 
-## Terrains and Planets
+
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/TERRAINSNPLANTS.png" align="center" height="100" width="500">
 
 ### Planet1:
 * Trees
