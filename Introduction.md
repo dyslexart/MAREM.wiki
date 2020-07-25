@@ -46,7 +46,7 @@
 ***
 
 
-<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/COMPUTR%20REQUIREMENTS.png" align="center" height="100" width="400">
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/COMPUTR%20REQUIREMENTS.png" align="center" height="125" width="500">
 
 * Medium
 
