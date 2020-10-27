@@ -15,9 +15,10 @@ Camera references:
 
 ### Mockup Camera:
 
-<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Mockup.png" align="centre" height="450" width="800">
-<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/Mockup_Gameplay.PNG" align="centre" height="450" width="800">
-<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/MockupLevel1.PNG" align="centre" height="450" width="800">
+<img src="https://github.com/dyslexart/MahRemLosViajesDeKanna/blob/master/WikiResources/Mockup.png" align="centre" height="720" width="960">
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/BlockingTitleScreen.png" align="centre" height="720" width="960">
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/Mockup_Gameplay.PNG" align="centre" height="720" width="960">
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/MockupLevel1.PNG" align="centre" height="720" width="960">
 
 ***
 
