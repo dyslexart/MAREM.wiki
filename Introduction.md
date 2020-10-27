@@ -21,7 +21,7 @@
 
 ***
 
-<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/ADJECTIVES.png" align="center" height="100" width="500">
+<img src="https://github.com/dyslexart/MAREM/blob/master/WikiResources/WikiaTitles/ADJECTIVES.png" align="center" height="100" width="400">
 
 * Space
 * Adventure
